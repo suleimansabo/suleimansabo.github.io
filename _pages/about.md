@@ -8,21 +8,17 @@ redirect_from:
   - /about.html
 ---
 
-<div align="justify">
+<p>I am a PhD researcher in Computer Science at <a href="https://www.ncl.ac.uk/">Newcastle University</a>, in the <a href="https://www.ncl.ac.uk/computing/research/srs/">Secure and Resilient Systems</a> research group. My thesis is on threat modelling, attack detection and classification in cyber-physical systems. I work on telling sensor faults from cyberattacks when both can produce similar readings in an industrial system.</p>
 
-<p>I am a PhD researcher in Computer Science at <a href="https://www.ncl.ac.uk/">Newcastle University</a>, where I’m part of the <a href="https://www.ncl.ac.uk/computing/research/srs/">Secure and Resilient Systems (SRS) research group</a>. My thesis is on threat modelling, attack detection and classification in cyber-physical systems. My work focuses on the intersection of Artificial Intelligence and system security, particularly the real-time detection and classification of anomalies in industrial CPS environments.</p>
+<p>I hold an MSc in Cyber Security with Distinction and a BSc in Computer Science (Software Engineering) with First-Class Honours, both from Newcastle University. My master’s dissertation compared component-level and system-level risk assessment on the SWaT testbed. My undergraduate dissertation examined digital signatures for secure and accessible electronic voting in Nigeria.</p>
 
-<p>I earned a Distinction in MSc Cyber Security and a First-Class Honours in BSc Computer Science (Software Engineering) from Newcastle University. My Master’s dissertation evaluated component-level versus system-level risk assessment strategies in CPS using the SWaT testbed and threat modeling techniques. My undergraduate research explored the use of digital signatures to address challenges related to trust, usability, and accessibility in Nigeria's electronic voting systems.</p>
-
-<p>Currently, I’m exploring:</p>
+<p>My research interests are:</p>
 <ul>
-  <li>AI-driven anomaly classification in CPS</li>
-  <li>Adversarial machine learning and stealth attack profiling</li>
-  <li>Real-time threat attribution and behavior modeling</li>
-  <li>Model extraction and secure inference in distributed control environments</li>
+  <li>AI-driven anomaly classification in cyber-physical systems</li>
+  <li>Adversarial machine learning and stealth attacks</li>
+  <li>Real-time threat attribution and behaviour modelling</li>
+  <li>Model extraction and secure inference in distributed control systems</li>
 </ul>
-
-</div>
 
 ## News
 - **2026**: Awarded the ncl+ Award by Newcastle University Careers Service.

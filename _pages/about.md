@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Suleiman Sabo Muhammad"
+title: "Suleiman Muhammad Sabo"
 excerpt: "PhD researcher in Cyber-Physical Systems security at Newcastle University."
 author_profile: true
 redirect_from: 

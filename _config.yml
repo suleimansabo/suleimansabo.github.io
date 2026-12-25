@@ -7,9 +7,9 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Suleiman Sabo Muhammad"
+title                    : "Suleiman Muhammad Sabo"
 title_separator          : "-"
-name                     : &name "Suleiman Sabo Muhammad"
+name                     : &name "Suleiman Muhammad Sabo"
 description              : &description "PhD researcher in Cyber-Physical Systems security at Newcastle University, working on AI-driven anomaly detection in industrial systems."
 url                      : https://suleimansabo.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -80,7 +80,7 @@ analytics:
 
 # Site Author
 author:
-  name             : &name "Suleiman Sabo Muhammad"
+  name             : &name "Suleiman Muhammad Sabo"
   avatar           : "Suleiman.jpg"
   bio              : "PhD researcher in CPS security, Newcastle University"
   location         : "Newcastle Upon Tyne, UK"

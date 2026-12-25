@@ -22,9 +22,9 @@ redirect_from:
 
 ## News
 - **2026**: Awarded the ncl+ Award by Newcastle University Careers Service.
-- **2025-Feb**: Began my PhD in Computer Science at [Newcastle University](https://www.ncl.ac.uk/), supported by a [PTDF](https://scholarship.ptdf.gov.ng/) PhD scholarship.
-- **2024-Nov**: Proud to announce that I have been awarded the [Sage](https://www.sage.com/en-gb/company/about-sage/the-sage/) and School Prize for the Best Overall Performance by an MSc Cyber Security student in the School of Computing at [Newcastle University](https://www.ncl.ac.uk/).
-- **2024-May**: I am thrilled to announce that my travel grant application to attend the [CISPA Summer School 2024](https://cispa.de/summer-school-usable) on Usable Security in Saarbrücken, Germany, has been accepted.
-- **2023-Sept**: Excited to have started a Master’s program at Newcastle University.
-- **2023-July**: Thrilled to have been granted the [PTDF](https://scholarship.ptdf.gov.ng/) scholarship.
-- **2023-June**: Proud to announce that I have graduated with a degree in Computer Science (Software Engineering) from Newcastle University.
+- **2025-Feb**: Began a PhD in Computer Science at [Newcastle University](https://www.ncl.ac.uk/), supported by a [PTDF](https://scholarship.ptdf.gov.ng/) PhD scholarship.
+- **2024-Nov**: Awarded the [Sage](https://www.sage.com/en-gb/company/about-sage/the-sage/) and School Prize for the best overall performance by an MSc Cyber Security student in the School of Computing at [Newcastle University](https://www.ncl.ac.uk/).
+- **2024-May**: Awarded a travel grant to attend the [CISPA Summer School 2024](https://cispa.de/summer-school-usable) on Usable Security in Saarbrücken, Germany.
+- **2023-Sept**: Started a Master’s program at Newcastle University.
+- **2023-July**: Awarded a [PTDF](https://scholarship.ptdf.gov.ng/) scholarship.
+- **2023-June**: Graduated with a degree in Computer Science (Software Engineering) from Newcastle University.

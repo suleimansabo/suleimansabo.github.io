@@ -18,6 +18,66 @@
         </ul>
         <ul class="hidden-links hidden"></ul>
       </nav>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme">
+        <svg class="theme-toggle__moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+        </svg>
+        <svg class="theme-toggle__sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+        </svg>
+        <span class="theme-toggle__label" aria-hidden="true">Dark</span>
+      </button>
     </div>
   </div>
 </div>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var button = document.getElementById('theme-toggle');
+    var label = button.querySelector('.theme-toggle__label');
+
+    function apply(theme) {
+      var dark = theme === 'dark';
+      root.setAttribute('data-theme', dark ? 'dark' : 'light');
+      var action = dark ? 'Switch to light theme' : 'Switch to dark theme';
+      button.setAttribute('aria-label', action);
+      button.setAttribute('title', action);
+      label.textContent = dark ? 'Light' : 'Dark';
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) {
+        meta.setAttribute('content', dark ? '#14191f' : '#ffffff');
+      }
+    }
+
+    function saved() {
+      try {
+        return localStorage.getItem('site-theme') === 'dark' ? 'dark' : 'light';
+      } catch (e) {
+        return root.getAttribute('data-theme') || 'light';
+      }
+    }
+
+    apply(root.getAttribute('data-theme'));
+
+    button.addEventListener('click', function () {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      apply(next);
+      try {
+        localStorage.setItem('site-theme', next);
+      } catch (e) {}
+    });
+
+    window.addEventListener('storage', function (event) {
+      if (event.key === 'site-theme' || event.key === null) {
+        apply(saved());
+      }
+    });
+
+    window.addEventListener('pageshow', function (event) {
+      if (event.persisted) {
+        apply(saved());
+      }
+    });
+  })();
+</script>

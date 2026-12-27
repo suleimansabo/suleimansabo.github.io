@@ -8,17 +8,11 @@ redirect_from:
   - /about.html
 ---
 
-<p>I am a PhD researcher in Computer Science at <a href="https://www.ncl.ac.uk/">Newcastle University</a>, in the <a href="https://www.ncl.ac.uk/computing/research/srs/">Secure and Resilient Systems</a> research group. My thesis is on threat modelling, attack detection and classification in cyber-physical systems. I work on telling sensor faults from cyberattacks when both can produce similar readings in an industrial system.</p>
+<p>I am a PhD researcher in Computer Science at <a href="https://www.ncl.ac.uk/">Newcastle University</a>, where I am part of the <a href="https://www.ncl.ac.uk/computing/research/srs/">Secure and Resilient Systems (SRS)</a> research group and the <a href="https://edgeaihub.co.uk/">National Edge AI Hub</a>.</p>
 
-<p>I hold an MSc in Cyber Security with Distinction and a BSc in Computer Science (Software Engineering) with First-Class Honours, both from Newcastle University.</p>
+<p>My research is driven by an interest in understanding how we can make cyber-physical systems more secure and resilient. I am particularly interested in threat modelling, risk assessment and the application of machine learning to cybersecurity challenges.</p>
 
-<p>My research interests are:</p>
-<ul>
-  <li>AI-driven anomaly classification in cyber-physical systems</li>
-  <li>Adversarial machine learning and stealth attacks</li>
-  <li>Real-time threat attribution and behaviour modelling</li>
-  <li>Model extraction and secure inference in distributed control systems</li>
-</ul>
+<p>Beyond my research, I enjoy teaching, developing learning materials and engaging with the wider research community through collaborations, conferences and peer review.</p>
 
 ## News
 - **2026**: Awarded the ncl+ Award by Newcastle University Careers Service.

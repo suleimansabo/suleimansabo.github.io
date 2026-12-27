@@ -8,9 +8,9 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD researcher in Computer Science at [Newcastle University](https://www.ncl.ac.uk/), part of the [Secure and Resilient Systems (SRS)](https://www.ncl.ac.uk/computing/research/srs/) research group and the [National Edge AI Hub](https://edgeaihub.co.uk/).
+I am a PhD researcher in Computer Science at [Newcastle University](https://www.ncl.ac.uk/). I am part of the [Secure and Resilient Systems (SRS)](https://www.ncl.ac.uk/computing/research/srs/) research group, the [National Edge AI Hub](https://edgeaihub.co.uk/) and the [Cryptography and AI Security Lab](http://aydinabadi.com/lab/).
 
-My research focuses on cyber-physical systems security. I use threat modelling and risk assessment to study security weaknesses in industrial systems and explore how machine learning can improve their resilience. I also contribute to university teaching, course development and academic peer review.
+I study the security of cyber-physical systems, using threat modelling to assess security risks and machine learning to understand abnormal system behaviour. Much of my current work involves graph neural networks for anomaly classification and threat attribution. I also have an interest in adversarial machine learning. Alongside my research, I teach university modules, develop course materials and review conference papers.
 
 ## News
 - **2026**: Awarded the ncl+ Award by Newcastle University Careers Service.

@@ -8,11 +8,9 @@ redirect_from:
   - /about.html
 ---
 
-<p>I am a PhD researcher in Computer Science at <a href="https://www.ncl.ac.uk/">Newcastle University</a>, where I am part of the <a href="https://www.ncl.ac.uk/computing/research/srs/">Secure and Resilient Systems (SRS)</a> research group and the <a href="https://edgeaihub.co.uk/">National Edge AI Hub</a>.</p>
+I am a PhD researcher in Computer Science at [Newcastle University](https://www.ncl.ac.uk/), part of the [Secure and Resilient Systems (SRS)](https://www.ncl.ac.uk/computing/research/srs/) research group and the [National Edge AI Hub](https://edgeaihub.co.uk/).
 
-<p>My research is driven by an interest in understanding how we can make cyber-physical systems more secure and resilient. I am particularly interested in threat modelling, risk assessment and the application of machine learning to cybersecurity challenges.</p>
-
-<p>Beyond my research, I enjoy teaching, developing learning materials and engaging with the wider research community through collaborations, conferences and peer review.</p>
+My research focuses on cyber-physical systems security. I use threat modelling and risk assessment to study security weaknesses in industrial systems and explore how machine learning can improve their resilience. I also contribute to university teaching, course development and academic peer review.
 
 ## News
 - **2026**: Awarded the ncl+ Award by Newcastle University Careers Service.
